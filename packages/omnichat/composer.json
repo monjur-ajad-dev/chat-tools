@@ -1,0 +1,29 @@
+{
+    "name": "omnichat/chat-package",
+    "description": "A production-ready live chat system for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "OmniChat Team"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "pusher/pusher-php-server": "^7.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "OmniChat\\": "src/",
+            "OmniChat\\Database\\": "database/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "OmniChat\\Providers\\ChatServiceProvider"
+            ]
+        }
+    }
+}
